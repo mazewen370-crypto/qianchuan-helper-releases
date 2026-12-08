@@ -6,13 +6,13 @@
     <description>千川修改助手更新</description>
     <language>zh</language>
     <item>
-      <title>0.7.1 (34)</title>
-      <pubDate>Tue, 08 Dec 2026 13:57:02 +0800</pubDate>
-      <enclosure url="https://github.com/mazewen370-crypto/qianchuan-helper-releases/releases/download/v0.7.1-34/qianchuan-helper-v0.7.1-34.dmg"
-                 length="318064926"
+      <title>0.7.1 (35)</title>
+      <pubDate>Tue, 08 Dec 2026 15:50:58 +0800</pubDate>
+      <enclosure url="https://github.com/mazewen370-crypto/qianchuan-helper-releases/releases/download/v0.7.1-35/qianchuan-helper-v0.7.1-35.dmg"
+                 length="323482840"
                  type="application/octet-stream"
-                 sparkle:edSignature="Wt7Y5dPQZDoemeGOnSLZPxAJeQLc5UfOU7HilA+DxSxE7zhwSbWsgJZ1F6HirsIEP5EIIsZwX5StcR5K5rsEBA=="
-                 sparkle:version="34"
+                 sparkle:edSignature="wqv9cTsQslS5W5+B7lLpd8K2wtZsM6j0i+2NeDlBXttE7wx9agBK9msh/X1B4kIWgcjmkdLapmEBD6Lj12owDw=="
+                 sparkle:version="35"
                  sparkle:shortVersionString="0.7.1"
                  sparkle:minimumSystemVersion="13.0"/>
     </item>
