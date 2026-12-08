@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>千川修改助手</title>
+    <link>https://mazewen370-crypto.github.io/qianchuan-helper-releases/appcast.xml</link>
+    <description>千川修改助手更新</description>
+    <language>zh</language>
+    <item>
+      <title>0.7.1 (34)</title>
+      <pubDate>Tue, 08 Dec 2026 13:57:02 +0800</pubDate>
+      <enclosure url="https://github.com/mazewen370-crypto/qianchuan-helper-releases/releases/download/v0.7.1-34/qianchuan-helper-v0.7.1-34.dmg"
+                 length="318064926"
+                 type="application/octet-stream"
+                 sparkle:edSignature="Wt7Y5dPQZDoemeGOnSLZPxAJeQLc5UfOU7HilA+DxSxE7zhwSbWsgJZ1F6HirsIEP5EIIsZwX5StcR5K5rsEBA=="
+                 sparkle:version="34"
+                 sparkle:shortVersionString="0.7.1"
+                 sparkle:minimumSystemVersion="13.0"/>
+    </item>
+  </channel>
+</rss>
